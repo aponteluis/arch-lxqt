@@ -1,0 +1,19 @@
+Notification {
+    color: palette(window-text);
+    background: palette(window);
+    border: 1px solid #262626;
+    margin: 0px;
+}
+
+#closeButton {
+    border: none;
+    padding: 2px;
+}
+
+#closeButton:hover {
+    background: palette(highlight);
+}
+
+#appLabel {
+    font-weight: bold;
+}

@@ -1,0 +1,10 @@
+dragonfly-reverb
+guitarix
+gxplugins.lv2
+lsp-plugins-lv2
+qpwgraph
+realtime-privileges
+reaper
+sfizz-vst3
+surge-xt-vst3
+x42-plugins

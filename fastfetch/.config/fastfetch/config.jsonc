@@ -1,0 +1,15 @@
+{
+  "logo": { "type": "small", "color": { "1": "white", "2": "bright_black" }, "padding": { "top": 1, "left": 2, "right": 3 } },
+  "display": { "separator": "  ", "color": { "keys": "bright_black", "output": "white" } },
+  "modules": [
+    { "type": "title", "color": { "user": "bright_white", "at": "bright_black", "host": "white" } },
+    { "type": "os", "key": "os " },
+    { "type": "kernel", "key": "ker" },
+    { "type": "packages", "key": "pkg" },
+    { "type": "wm", "key": "wm " },
+    { "type": "terminal", "key": "trm" },
+    { "type": "memory", "key": "mem" },
+    { "type": "uptime", "key": "up " },
+    { "type": "colors", "symbol": "circle" }
+  ]
+}

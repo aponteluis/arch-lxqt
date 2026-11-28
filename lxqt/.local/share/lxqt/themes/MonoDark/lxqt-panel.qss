@@ -1,0 +1,94 @@
+/*
+ * MonoDark panel
+ * #101010 base  #161616 window  #222222 hover  #262626 active
+ * #333333 selection  #707070 dim  #d4d4d4 text  #ffffff bright
+ * Buttons are square: panelSize and taskbar buttonWidth in panel.conf must match.
+ */
+
+LXQtPanel #BackgroundWidget {
+    background: #101010;
+}
+
+Plugin, LXQtPanelPlugin {
+    padding: 0;
+}
+
+/* buttons */
+LXQtPanel QToolButton {
+    background: transparent;
+    border: none;
+    margin: 0;
+    padding: 0 2px; /* 16px icon + 4px = panel height */
+    color: #d4d4d4;
+}
+
+LXQtPanel QToolButton:hover {
+    background: #222222;
+}
+
+LXQtPanel QToolButton:checked,
+LXQtPanel QToolButton:on {
+    background: #262626;
+    color: #ffffff;
+}
+
+#TaskBar QToolButton[urgent="true"],
+#DesktopSwitch QToolButton[urgent="true"] {
+    background: #333333;
+    color: #ffffff;
+}
+
+/* desktop numbers */
+#DesktopSwitch QToolButton {
+    min-width: 20px;
+    max-width: 20px;
+    padding: 0;
+    color: #707070;
+}
+
+#DesktopSwitch QToolButton:checked,
+#DesktopSwitch QToolButton:on {
+    color: #ffffff;
+}
+
+/* keyboard layout */
+#KbIndicator QLabel {
+    color: #d4d4d4;
+    background: transparent;
+    padding: 0 4px;
+}
+
+/* popups */
+QToolTip {
+    background: #222222;
+    color: #d4d4d4;
+    border: none;
+    padding: 2px 4px;
+}
+
+QMenu,
+#TaskBar LXQtGroupPopup,
+#LXQtMountPopup {
+    background: #161616;
+    color: #d4d4d4;
+    border: 1px solid #262626;
+}
+
+QMenu::item {
+    padding: 3px 18px 3px 8px;
+}
+
+QMenu::item:selected {
+    background: #333333;
+    color: #ffffff;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #262626;
+    margin: 2px 0;
+}
+
+#qt_calendar_navigationbar {
+    background: #222222;
+}

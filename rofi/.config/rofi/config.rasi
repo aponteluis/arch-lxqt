@@ -1,0 +1,51 @@
+configuration {
+    modes: "drun,run,window";
+    show-icons: true;
+    icon-theme: "breeze-dark";
+    font: "JetBrainsMono Nerd Font 8";
+    matching: "fuzzy";
+    sort: true;
+    drun-display-format: "{name}";
+    display-drun: "apps";
+    display-run: "run";
+    display-window: "windows";
+    kb-mode-next: "Control+Tab";
+    kb-mode-previous: "Control+ISO_Left_Tab";
+}
+
+@theme "/dev/null"
+
+* {
+    bg:     #161616;
+    bg-alt: #222222;
+    fg:     #d4d4d4;
+    dim:    #707070;
+    sel:    #333333;
+    edge:   #262626;
+    urgent: #ffffff;
+    background-color: transparent;
+    text-color: @fg;
+    border-color: @edge;
+}
+
+window { location: center; width: 360px; background-color: @bg; border: 1px; }
+mainbox { padding: 4px; spacing: 4px; children: [ inputbar, listview, mode-switcher ]; }
+
+inputbar { padding: 4px 6px; spacing: 6px; background-color: @bg-alt; children: [ prompt, entry ]; }
+prompt { text-color: @dim; }
+entry { placeholder: "search"; placeholder-color: @dim; cursor: text; }
+
+listview { lines: 10; fixed-height: false; scrollbar: false; spacing: 0; }
+element { padding: 3px 6px; spacing: 6px; cursor: pointer; background-color: @bg; }
+element normal.active, element alternate.active { text-color: #ffffff; }
+element normal.urgent, element alternate.urgent { text-color: @urgent; }
+element selected { background-color: @sel; text-color: #ffffff; }
+element-icon { size: 16px; background-color: inherit; }
+element-text { text-color: inherit; background-color: inherit; vertical-align: 0.5; }
+
+mode-switcher { spacing: 0; }
+button { padding: 3px; text-color: @dim; background-color: @bg-alt; cursor: pointer; }
+button selected { text-color: @fg; background-color: @sel; }
+
+message { padding: 4px 6px; background-color: @bg-alt; }
+textbox { text-color: @fg; }

@@ -1,0 +1,63 @@
+/* MonoDark colors on top of Adwaita (dark). Same values as lxqt.conf [Palette]. */
+
+@define-color mono_base   #101010;
+@define-color mono_window #161616;
+@define-color mono_hover  #222222;
+@define-color mono_edge   #262626;
+@define-color mono_sel    #333333;
+@define-color mono_dim    #707070;
+@define-color mono_text   #d4d4d4;
+@define-color mono_link   #c8c8c8;
+
+window, dialog, .background, menu, .menu, popover.background, tooltip.background {
+    background-color: @mono_window;
+    color: @mono_text;
+}
+
+headerbar, menubar, toolbar, .titlebar, statusbar {
+    background: @mono_window;
+    border-color: @mono_edge;
+    box-shadow: none;
+}
+
+textview text, .view, treeview, iconview, entry, list, row {
+    background-color: @mono_base;
+    color: @mono_text;
+}
+
+entry, frame > border, separator {
+    border-color: @mono_edge;
+}
+
+button {
+    background: @mono_hover;
+    border-color: @mono_edge;
+    box-shadow: none;
+    color: @mono_text;
+}
+
+button:hover, menuitem:hover, modelbutton:hover {
+    background: @mono_sel;
+}
+
+*:selected, .view:selected, row:selected, text selection {
+    background-color: @mono_sel;
+    color: #ffffff;
+}
+
+*:disabled {
+    color: @mono_dim;
+}
+
+scrollbar, scrollbar trough {
+    background-color: @mono_base;
+    border: none;
+}
+
+scrollbar slider {
+    background-color: @mono_sel;
+}
+
+*:link, link {
+    color: @mono_link;
+}
