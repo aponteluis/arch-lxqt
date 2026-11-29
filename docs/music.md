@@ -1,6 +1,6 @@
 # daw
 
-Everything I use to make music here and my system say yes. REAPER with Linux-native plugins, sampled guitars, OpenUtau for vocals and future plugins that I'll mention here.
+Everything I use to make music here, and my system says yes. REAPER with Linux-native plugins, sampled guitars, OpenUtau for vocals and future plugins that I'll mention here.
 
 ## Plugins
 
@@ -17,7 +17,7 @@ sudo pacman -S --needed - < packages/music.txt
 | Surge XT | `surge-xt-vst3` | VST3 |
 | sfizz | `sfizz-vst3` | VST3 |
 | Guitarix + Gx amps/pedals | `guitarix` `gxplugins.lv2` | LV2 |
-| x42 | `x42-plugins` | LV2 |
+| x42 | `x42-plugins-lv2` | LV2 |
 | Dragonfly Reverb | `dragonfly-reverb` | LV2, VST3 |
 | LSP | `lsp-plugins-lv2` | LV2 |
 | qpwgraph | `qpwgraph` | app |
@@ -39,7 +39,7 @@ Log out and in. `ulimit -r` prints `98`.
 
 ### chmaha JSFX packs
 
-REAPER stopped shipping these JSFX ports in 7.84, so they come from chmaha's releases. I often check if he upload new one and installed,.
+REAPER stopped shipping these JSFX ports in 7.84, so they come from chmaha's releases. I often check if he uploads new ones and install them.
 
 ```
 mkdir -p ~/Downloads/chmaha && cd ~/Downloads/chmaha
@@ -71,9 +71,9 @@ Load them with sfizz on a track. Emily is acoustic, Shiny is electric (its `.sfz
 flatpak install flathub com.openutau.OpenUtau
 ```
 
-Teto English: `TETO-English-150401.zip` from https://kasaneteto.jp/utau/, OpenUtau → Tools → Install Singer (Shift-JIS), phonemizer EN X-SAMPA. That'll work
+Teto English: `TETO-English-150401.zip` from https://kasaneteto.jp/utau/, OpenUtau → Tools → Install Singer (Shift-JIS), phonemizer EN X-SAMPA. That'll work.
 
 
 ## Not in this repo
 
-`~/.config/REAPER` is 2 GB, all of it the JSFX packs, and `reaper.ini` is mostly window positions (I didn't config anything yet). The guitars and the voicebank are must be downloaded, not stored here!\1!
+`~/.config/REAPER` is 2 GB, all of it the JSFX packs, and `reaper.ini` is mostly window positions (I didn't config anything yet). The guitars and the voicebank must be downloaded, they're not stored here!

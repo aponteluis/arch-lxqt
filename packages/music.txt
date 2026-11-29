@@ -7,4 +7,4 @@ realtime-privileges
 reaper
 sfizz-vst3
 surge-xt-vst3
-x42-plugins
+x42-plugins-lv2

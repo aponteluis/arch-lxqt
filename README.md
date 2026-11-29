@@ -24,13 +24,16 @@ Every folder is a [GNU Stow](https://www.gnu.org/software/stow/) package laid ou
 
 | Folder | What's in it |
 |---|---|
-| `autostart` | redshift and the monitor setup at login; the runner and blueman tray are turned off |
+| `applications` | hides launcher entries I don't use |
+| `autostart` | redshift and the monitor setup at login; the runner, power manager and some trays are off |
 | `bash` | `.bashrc` and the prompt |
 | `code` | Code - OSS settings, grays to match the theme |
 | `fastfetch` | fastfetch config |
 | `fontconfig` | grayscale font smoothing |
 | `gtk` | GTK 3 and 4 settings, `gtk.css` with the grays |
+| `librewolf` | sites get my time zone |
 | `lxqt` | panel, shortcuts, session, notifications, monitor, power, MonoDark theme and palette |
+| `mpv` | hardware decoding |
 | `openbox` | `rc.xml` and the MonoDark title bars |
 | `pcmanfm` | file manager and wallpaper |
 | `pipewire` | JACK buffer for low latency (256 / 48000) |
@@ -42,6 +45,7 @@ The rest isn't stowed:
 
 - `packages/`: `pkglist.txt` for the system, `music.txt` for the optional music stuff, `flatpaks.txt`
 - `docs/music.md`: my music production setup
+- `.stowrc`: stow links files, never whole folders
 
 ## Install
 
@@ -72,9 +76,9 @@ cd ~/.dotfiles
 sudo pacman -S --needed - < packages/pkglist.txt
 sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 xargs flatpak install -y flathub < packages/flatpaks.txt
-sudo systemctl enable sddm NetworkManager bluetooth cups fstrim.timer
+sudo systemctl enable sddm NetworkManager bluetooth cups.socket fstrim.timer
 rm ~/.bashrc
-stow autostart bash code fastfetch fontconfig gtk lxqt openbox pcmanfm pipewire qterminal rofi xscreensaver
+stow applications autostart bash code fastfetch fontconfig gtk librewolf lxqt mpv openbox pcmanfm pipewire qterminal rofi xscreensaver
 reboot
 ```
 
