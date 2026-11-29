@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Hibernate
+Exec=lxqt-leave --hibernate
+NoDisplay=true
