@@ -1,5 +1,8 @@
 {
   "window.titleBarStyle": "native",
+  "window.menuBarVisibility": "toggle",
+  "editor.minimap.enabled": false,
+  "workbench.reduceMotion": "on",
   "editor.fontFamily": "'JetBrainsMono Nerd Font Mono', monospace",
   "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font Mono'",
   "workbench.colorCustomizations": {

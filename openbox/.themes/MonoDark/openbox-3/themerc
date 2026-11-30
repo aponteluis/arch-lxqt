@@ -4,7 +4,7 @@
 # No borders: the focused window has the lighter title bar.
 border.width: 0
 padding.width: 4
-padding.height: 3
+padding.height: 2
 window.handle.width: 0
 window.client.padding.width: 0
 window.client.padding.height: 0
