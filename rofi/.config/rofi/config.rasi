@@ -5,6 +5,7 @@ configuration {
     font: "JetBrainsMono Nerd Font 8";
     matching: "fuzzy";
     sort: true;
+    sorting-method: "fzf";
     drun-display-format: "{name}";
     display-drun: "apps";
     display-run: "run";

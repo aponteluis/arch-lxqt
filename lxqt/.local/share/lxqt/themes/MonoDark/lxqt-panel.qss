@@ -26,6 +26,10 @@ LXQtPanel QToolButton:hover {
     background: #222222;
 }
 
+LXQtPanel QToolButton:pressed {
+    background: #333333;
+}
+
 LXQtPanel QToolButton:checked,
 LXQtPanel QToolButton:on {
     background: #262626;
