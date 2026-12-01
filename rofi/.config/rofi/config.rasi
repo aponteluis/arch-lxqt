@@ -30,7 +30,7 @@ configuration {
 }
 
 window { location: center; width: 360px; background-color: @bg; border: 1px; }
-mainbox { padding: 4px; spacing: 4px; children: [ inputbar, listview, mode-switcher ]; }
+mainbox { padding: 4px; spacing: 4px; children: [ inputbar, listview ]; }
 
 inputbar { padding: 4px 6px; spacing: 6px; background-color: @bg-alt; children: [ prompt, entry ]; }
 prompt { text-color: @dim; }
@@ -43,10 +43,6 @@ element normal.urgent, element alternate.urgent { text-color: @urgent; }
 element selected { background-color: @sel; text-color: #ffffff; }
 element-icon { size: 16px; background-color: inherit; }
 element-text { text-color: inherit; background-color: inherit; vertical-align: 0.5; }
-
-mode-switcher { spacing: 0; }
-button { padding: 3px; text-color: @dim; background-color: @bg-alt; cursor: pointer; }
-button selected { text-color: @fg; background-color: @sel; }
 
 message { padding: 4px 6px; background-color: @bg-alt; }
 textbox { text-color: @fg; }

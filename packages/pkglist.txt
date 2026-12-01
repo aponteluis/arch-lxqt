@@ -89,6 +89,7 @@ wget
 wireplumber
 wpa_supplicant
 xdg-desktop-portal-lxqt
+xdg-terminal-exec
 xdg-utils
 xorg-server
 xorg-xrandr
