@@ -18,7 +18,7 @@ LXQtPanel QToolButton {
     background: transparent;
     border: none;
     margin: 0;
-    padding: 0 2px; /* 16px icon + 4px = panel height */
+    padding: 0; /* 16px icon = panel height */
     color: #d4d4d4;
 }
 
@@ -44,8 +44,8 @@ LXQtPanel QToolButton:on {
 
 /* desktop numbers */
 #DesktopSwitch QToolButton {
-    min-width: 20px;
-    max-width: 20px;
+    min-width: 16px;
+    max-width: 16px;
     padding: 0;
     color: #707070;
 }
