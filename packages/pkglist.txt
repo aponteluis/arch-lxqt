@@ -20,6 +20,7 @@ grub
 gst-plugin-pipewire
 gvfs
 gvfs-mtp
+hplip
 htop
 intel-ucode
 keepassxc
