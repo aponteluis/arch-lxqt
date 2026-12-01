@@ -6,6 +6,7 @@ blueman
 bluez
 bluez-utils
 breeze-icons
+cdparanoia
 code
 cups
 cups-pk-helper
@@ -23,6 +24,8 @@ htop
 intel-ucode
 keepassxc
 l3afpad
+libayatana-appindicator
+libdvdcss
 libpulse
 libreoffice-fresh
 librewolf
@@ -85,12 +88,14 @@ ttf-liberation
 unrar
 vim
 vulkan-intel
+webkit2gtk-4.1
 wget
 wireplumber
 wpa_supplicant
 xdg-desktop-portal-lxqt
 xdg-terminal-exec
 xdg-utils
+xfburn
 xorg-server
 xorg-xrandr
 xorg-xrdb
