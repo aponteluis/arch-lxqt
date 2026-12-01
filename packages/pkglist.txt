@@ -87,6 +87,10 @@ ttf-jetbrains-mono-nerd
 ttf-liberation
 unrar
 vim
+vlc
+vlc-plugin-dvd
+vlc-plugin-ffmpeg
+vlc-plugin-freetype
 vulkan-intel
 webkit2gtk-4.1
 wget
