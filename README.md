@@ -8,7 +8,7 @@ A simple LXQt Desktop for my daily work C:
 |---|---|
 | OS | Arch Linux |
 | Desktop | LXQt on Openbox (X11), SDDM |
-| Panel | lxqt-panel, bottom, 20 px |
+| Panel | lxqt-panel, bottom, 16 px |
 | Terminal | QTerminal |
 | Shell | bash |
 | Launcher | rofi |
@@ -72,13 +72,7 @@ On the TTY, before the first LXQt login:
 
 ```
 git clone https://github.com/aponteluis/arch-lxqt.git ~/.dotfiles
-cd ~/.dotfiles
-sudo pacman -S --needed - < packages/pkglist.txt
-sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-xargs flatpak install -y flathub < packages/flatpaks.txt
-sudo systemctl enable sddm NetworkManager bluetooth cups.socket fstrim.timer
-rm ~/.bashrc
-stow applications autostart bash code fastfetch fontconfig gtk librewolf lxqt mpv openbox pcmanfm pipewire qterminal rofi xscreensaver
+~/.dotfiles/install.sh
 reboot
 ```
 
